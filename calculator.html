@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FITZONE - Fitness Calculator</title>
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/calculator.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">FIT<span>ZONE</span></a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="workout.html">Workout Plan</a></li>
+            <li><a href="calculator.html" class="active">Calculator</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <header class="calculator-hero">
+        <h1>FITNESS <span>CALCULATOR</span></h1>
+        <p>Calculate your fitness goals and track your progress.</p>
+    </header>
+
+    <main class="calculator-container">
+
+        <section class="calculator-card">
+            <h2>BMI Calculator</h2>
+            <p>Calculate your Body Mass Index.</p>
+
+            <label for="weight">Weight (kg)</label>
+            <input type="number" id="weight" placeholder="Enter your weight">
+
+            <label for="height">Height (cm)</label>
+            <input type="number" id="height" placeholder="Enter your height">
+
+            <button onclick="calculateBMI()">Calculate BMI</button>
+            <div id="bmi-result" class="result"></div>
+        </section>
+
+        <section class="calculator-card">
+            <h2>Water Calculator</h2>
+            <p>Calculate your approximate daily water needs.</p>
+
+            <label for="water-weight">Your Weight (kg)</label>
+            <input type="number" id="water-weight" placeholder="Enter your weight">
+
+            <button onclick="calculateWater()">Calculate Water</button>
+            <div id="water-result" class="result"></div>
+        </section>
+
+        <section class="calculator-card">
+            <h2>Calories Calculator</h2>
+            <p>Estimate your daily calorie needs.</p>
+
+            <label for="cal-weight">Weight (kg)</label>
+            <input type="number" id="cal-weight" placeholder="Enter your weight">
+
+            <label for="cal-height">Height (cm)</label>
+            <input type="number" id="cal-height" placeholder="Enter your height">
+
+            <label for="age">Age</label>
+            <input type="number" id="age" placeholder="Enter your age">
+
+            <label for="gender">Gender</label>
+            <select id="gender">
+                <option value="">Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+            </select>
+
+            <label for="activity">Activity Level</label>
+            <select id="activity">
+                <option value="">Select Activity</option>
+                <option value="1.2">Little or no exercise</option>
+                <option value="1.375">Light exercise</option>
+                <option value="1.55">Moderate exercise</option>
+                <option value="1.725">Heavy exercise</option>
+                <option value="1.9">Very heavy exercise</option>
+            </select>
+
+            <button onclick="calculateCalories()">Calculate Calories</button>
+            <div id="calories-result" class="result"></div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 FITZONE. All Rights Reserved.</p>
+    </footer>
+
+    <script src="JS/calculator.js"></script>
+</body>
+</html>

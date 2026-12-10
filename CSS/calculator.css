@@ -1,0 +1,165 @@
+/* =========================
+   CALCULATOR HERO
+========================= */
+
+.calculator-hero {
+    text-align: center;
+    padding: 90px 20px 60px;
+    background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+                url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.calculator-hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.calculator-hero h1 span {
+    color: #ff4d24;
+}
+
+.calculator-hero p {
+    color: #ccc;
+    font-size: 16px;
+}
+
+/* =========================
+   CALCULATOR CONTAINER
+========================= */
+
+.calculator-container {
+    background: #101010;
+    padding: 70px 8%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* =========================
+   CALCULATOR CARDS
+========================= */
+
+.calculator-card {
+    background: #1c1c1c;
+    padding: 35px 25px;
+    border-radius: 15px;
+    border: 1px solid #333;
+    transition: 0.3s ease;
+}
+
+.calculator-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff4d24;
+    box-shadow: 0 10px 30px rgba(255, 77, 36, 0.15);
+}
+
+.calculator-card h2 {
+    color: #ff4d24;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.calculator-card p {
+    color: #aaa;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   INPUTS AND LABELS
+========================= */
+
+.calculator-card label {
+    display: block;
+    color: white;
+    margin: 15px 0 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.calculator-card input,
+.calculator-card select {
+    width: 100%;
+    padding: 13px;
+    background: #292929;
+    border: 1px solid #444;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    margin-bottom: 10px;
+    font-family: inherit;
+}
+
+.calculator-card input:focus,
+.calculator-card select:focus {
+    border-color: #ff4d24;
+    box-shadow: 0 0 8px rgba(255, 77, 36, 0.2);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.calculator-card button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    background: #ff4d24;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.calculator-card button:hover {
+    background: #e63e18;
+    transform: scale(1.02);
+}
+
+/* =========================
+   RESULTS
+========================= */
+
+.result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #292929;
+    border-left: 4px solid #ff4d24;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    line-height: 1.7;
+    min-height: 10px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    .calculator-hero {
+        padding: 70px 15px 45px;
+    }
+
+    .calculator-hero h1 {
+        font-size: 30px;
+    }
+
+    .calculator-container {
+        padding: 40px 5%;
+        grid-template-columns: 1fr;
+    }
+
+    .calculator-card {
+        padding: 25px 20px;
+    }
+}

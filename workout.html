@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FITZONE | Workout Plan</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/workout.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                FIT<span>ZONE</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="workout.html" class="active">Workout Plan</a></li>
+                <li><a href="calculator.html">Calculator</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Page Hero -->
+
+    <section class="workout-hero">
+
+        <p>TRAIN HARDER. GET STRONGER.</p>
+
+        <h1>WORKOUT <span>PLAN</span></h1>
+
+        <p>
+            Choose your training level and build
+            your perfect workout routine.
+        </p>
+
+    </section>
+
+
+    <!-- Training Level -->
+
+    <section class="workout-section">
+
+        <div class="section-heading">
+            <p>STEP 01</p>
+            <h2>Choose Your Level</h2>
+        </div>
+
+        <div class="level-container">
+
+            <button class="level-card active" data-level="Beginner">
+                <h3>Beginner</h3>
+                <p>New to fitness training</p>
+            </button>
+
+            <button class="level-card" data-level="Intermediate">
+                <h3>Intermediate</h3>
+                <p>Some training experience</p>
+            </button>
+
+            <button class="level-card" data-level="Advanced">
+                <h3>Advanced</h3>
+                <p>Experienced athlete</p>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Training Days -->
+
+    <section class="workout-section">
+
+        <div class="section-heading">
+            <p>STEP 02</p>
+            <h2>Training Days</h2>
+        </div>
+
+        <div class="days-container">
+
+            <button class="day-card" data-days="3">3 Days</button>
+            <button class="day-card active" data-days="4">4 Days</button>
+            <button class="day-card" data-days="5">5 Days</button>
+            <button class="day-card" data-days="6">6 Days</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Workout Split -->
+
+    <section class="workout-section">
+
+        <div class="section-heading">
+            <p>STEP 03</p>
+            <h2>Choose Workout Split</h2>
+        </div>
+
+        <div class="split-container">
+
+            <button class="split-card active" data-split="PPL">
+                <h3>Push / Pull / Legs</h3>
+                <p>Train different muscle groups.</p>
+            </button>
+
+            <button class="split-card" data-split="Upper Lower">
+                <h3>Upper / Lower</h3>
+                <p>Divide upper and lower body.</p>
+            </button>
+
+            <button class="split-card" data-split="Full Body">
+                <h3>Full Body</h3>
+                <p>Train your whole body.</p>
+            </button>
+
+            <button class="split-card" data-split="Bro Split">
+                <h3>Bro Split</h3>
+                <p>Focus on one muscle group.</p>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Muscle Groups -->
+
+    <section class="workout-section">
+
+        <div class="section-heading">
+            <p>STEP 04</p>
+            <h2>Choose Muscle Group</h2>
+            <span>Select a muscle to explore exercises.</span>
+        </div>
+
+        <div class="muscle-container">
+
+            <button class="muscle-card" data-muscle="Chest">
+                <img src="Images/chest.jpg" alt="Chest muscles">
+                <h3>Chest</h3>
+            </button>
+
+            <button class="muscle-card" data-muscle="Back">
+                <img src="Images/back.jpg" alt="Back muscles">
+                <h3>Back</h3>
+            </button>
+
+            <button class="muscle-card" data-muscle="Arms">
+                <img src="Images/arms.jpg" alt="Arm muscles">
+                <h3>Arms</h3>
+            </button>
+
+            <button class="muscle-card" data-muscle="Shoulders">
+                <img src="Images/shoulders.jpg" alt="Shoulder muscles">
+                <h3>Shoulders</h3>
+            </button>
+
+            <button class="muscle-card" data-muscle="Legs">
+                <img src="Images/legs.jpg" alt="Leg muscles">
+                <h3>Legs</h3>
+            </button>
+
+            <button class="muscle-card" data-muscle="Abs">
+                <img src="Images/abs.jpg" alt="Abdominal muscles">
+                <h3>Abs</h3>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Exercises -->
+
+    <section class="workout-section exercises-section">
+
+        <div class="section-heading">
+            <p>STEP 05</p>
+            <h2 id="exercise-title">Choose a Muscle First</h2>
+            <span id="exercise-description">
+                Your exercises will appear here.
+            </span>
+        </div>
+
+        <div class="exercise-container" id="exercise-container">
+
+        </div>
+
+    </section>
+    <!-- Generated Workout Plan -->
+
+<section class="workout-section plan-section">
+
+    <div class="section-heading">
+        <p>STEP 06</p>
+        <h2>My Workout Plan</h2>
+        <span>Generate your personalized workout schedule.</span>
+    </div>
+
+    <div class="generate-container">
+
+        <button id="generate-plan" class="generate-btn">
+            Generate My Plan
+        </button>
+
+    </div>
+
+    <div id="plan-result" class="plan-result"></div>
+
+</section>
+
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <a href="index.html" class="logo">
+            FIT<span>ZONE</span>
+        </a>
+
+        <p>Train Hard. Live Strong. Stay Motivated.</p>
+
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="workout.html">Workout Plan</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 FITZONE. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="JS/workout.js"></script>
+
+</body>
+</html>

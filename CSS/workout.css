@@ -1,0 +1,304 @@
+/* Workout Hero */
+
+.workout-hero {
+    min-height: 300px;
+
+    background:
+        linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.85)),
+        url("../Images/hero.jpg") center/cover;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.workout-hero > p:first-child {
+    color: #FF6B24;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.workout-hero h1 {
+    font-size: 50px;
+    margin: 15px 0;
+}
+
+.workout-hero h1 span {
+    color: #FF6B24;
+}
+
+.workout-hero > p:last-child {
+    color: #AAAAAA;
+    font-size: 14px;
+}
+
+
+/* General Sections */
+
+.workout-section {
+    padding: 65px 8%;
+}
+
+.section-heading {
+    margin-bottom: 30px;
+}
+
+.section-heading > p {
+    color: #FF6B24;
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.section-heading span {
+    color: #999;
+    font-size: 14px;
+}
+
+
+/* Level Cards */
+
+.level-container,
+.split-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.level-card,
+.split-card,
+.day-card {
+    background: #1C1C1C;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 25px 15px;
+    color: white;
+    font-family: inherit;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.level-card h3,
+.split-card h3 {
+    margin-bottom: 10px;
+}
+
+.level-card p,
+.split-card p {
+    color: #999;
+    font-size: 13px;
+}
+
+.level-card:hover,
+.split-card:hover,
+.day-card:hover,
+.level-card.active,
+.split-card.active,
+.day-card.active {
+    border-color: #FF6B24;
+    background: #29201B;
+}
+
+
+/* Training Days */
+
+.days-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.day-card {
+    min-width: 100px;
+    font-weight: 600;
+}
+
+
+/* Split Cards */
+
+.split-container {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.split-card {
+    min-height: 130px;
+}
+
+
+/* Muscle Groups */
+
+.muscle-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.muscle-card {
+    background: #1C1C1C;
+    border: 1px solid #333;
+    border-radius: 12px;
+    overflow: hidden;
+    color: white;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .3s;
+}
+
+.muscle-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.muscle-card h3 {
+    padding: 18px;
+    font-size: 18px;
+}
+
+.muscle-card:hover,
+.muscle-card.active {
+    border-color: #FF6B24;
+    transform: translateY(-5px);
+}
+
+
+/* Exercise Cards */
+
+.exercise-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.exercise-card {
+    background: #1C1C1C;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+
+.exercise-card h3 {
+    margin-bottom: 15px;
+    color: #FF6B24;
+}
+
+.exercise-card p {
+    color: #BBBBBB;
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.add-btn {
+    margin-top: 18px;
+    background: #FF6B24;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .3s;
+}
+
+.add-btn:hover {
+    background: #E85B18;
+}
+
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .workout-hero h1 {
+        font-size: 36px;
+    }
+
+    .level-container,
+    .split-container,
+    .muscle-container,
+    .exercise-container {
+        grid-template-columns: 1fr;
+    }
+
+    .workout-section {
+        padding: 45px 6%;
+    }
+
+    .muscle-card img {
+        height: 220px;
+    }
+
+}
+/* =========================
+   GENERATE WORKOUT PLAN
+========================= */
+
+.plan-section {
+    background: #101010;
+}
+
+.generate-container {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.generate-btn {
+    padding: 16px 40px;
+    background: #ff4d24;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.generate-btn:hover {
+    background: #e63e18;
+    transform: translateY(-3px);
+}
+
+.plan-result {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.plan-day {
+    background: #1c1c1c;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    border-top: 4px solid #ff4d24;
+}
+
+.plan-day h3 {
+    color: #ff4d24;
+    margin-bottom: 15px;
+}
+
+.plan-day p {
+    color: #ddd;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.rest-day {
+    border-top-color: #777;
+}
+
+.rest-day h3 {
+    color: #aaa;
+}
